@@ -1,4 +1,4 @@
-#[matrimonial in Chennai](https://www.pyarasarishta.com)
+[Matrimonial in Chennai](https://www.pyarasarishta.com)
 
 
 Chennai is one of the main cities of Tamil Nadu and people there are highly educated and sharp minded. Chennai is advancing day by day interns of the educational sector, corporate sector and many more modes and area of business are opening day by day as the population there s of ample amount and recently, [matrimonial in Chennai](https://www.pyarasarishta.com) is increasing as marriage is on the zenith point there. A lot of people are getting married on the everyday basis and this has helped matrimonial to give a big rise and edge over many things and its popularity all around and in Chennai is soaring new heights and helping them every day.
